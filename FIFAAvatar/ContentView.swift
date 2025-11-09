@@ -9,13 +9,29 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        ZStack {
+            GradientBackgroundView()
+            VStack {
+                Text("Welcome to FIFA Avatar Assistant")
+                    .font(.title)
+                    .fontWeight(.bold)
+                    .foregroundColor(.white)
+            }
         }
-        .padding()
+        TabView {
+            AvatarAssistantView()
+                .tabItem {
+                    Label("Avatar", systemImage: "person.circle")
+                }
+            DirectionsView()
+                .tabItem {
+                    Label("Directions", systemImage: "map")
+                }
+            AmenitiesView()
+                .tabItem {
+                    Label("Amenities", systemImage: "list.bullet")
+                }
+        }
     }
 }
 
