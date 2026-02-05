@@ -1,11 +1,11 @@
 {
   "images" : [
     {
-      "filename" : "cougar.jpeg",
       "idiom" : "universal",
       "scale" : "1x"
     },
     {
+      "filename" : "cougar.jpeg",
       "idiom" : "universal",
       "scale" : "2x"
     },

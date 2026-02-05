@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSMicrophoneUsageDescription </key>
+	<string>This app uses the microphone so you can give voice commands to the FIFA assistant.</string>
+	<key>NSSpeechRecognitionUsageDescription </key>
+	<string>This app uses speech recognition so you can talk to the FIFA assistant hands-free.</string>
+</dict>
+</plist>

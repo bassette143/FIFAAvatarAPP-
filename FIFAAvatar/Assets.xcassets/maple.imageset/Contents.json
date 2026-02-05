@@ -1,11 +1,11 @@
 {
   "images" : [
     {
-      "filename" : "moose.jpeg",
       "idiom" : "universal",
       "scale" : "1x"
     },
     {
+      "filename" : "moose.jpeg",
       "idiom" : "universal",
       "scale" : "2x"
     },
