@@ -1,0 +1,21 @@
+# Secrets
+Secrets
+Secrets.plist
+Secrets.xcconfig
+.env
+.env.*
+
+# Xcode
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.build/
+.swiftpm/
